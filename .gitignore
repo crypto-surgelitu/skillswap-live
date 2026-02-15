@@ -1,0 +1,36 @@
+﻿# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+coverage/
+
+# Temporary files
+tmp/
+tmp_rovodev_*
+
+# Database
+*.sqlite
+
+# Uploads
+uploads/
